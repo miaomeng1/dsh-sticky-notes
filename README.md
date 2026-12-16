@@ -2,6 +2,8 @@
 
 本项目基于 [Saiful Pantho 的 Sticky Notes 0.3.1](https://github.com/Saifulpantho/deepseek-harness-sticky-notes) 修改，保留原作者版权和 GPL-2.0-only 许可。原项目介绍见 [UPSTREAM.md](UPSTREAM.md)。
 
+[Lab2 设计说明与答辩问答](https://github.com/miaomeng1/dsh-sticky-notes/blob/main/DESIGN.md) · [运行截图](demo/board.png)
+
 ## 安装与启动
 
 日常使用选桌面端安装。临时演示选 Web 启动。两种方式任选一种，避免重复加载。测试用 DSH 版本为 `0.3.0-rc.2`。
@@ -18,19 +20,13 @@ macOS 已确认安装记录。Windows 桌面端与重启恢复仍需实机验证
 
 先安装 DeepSeek Harness 和带 npm 的 Node.js。终端中运行 `node -v` 和 `npm -v` 应显示版本号。
 
-**macOS** 可直接运行已发布的 [npm 包](https://www.npmjs.com/package/@miaomeng1/dsh-sticky-notes)。
+macOS 和 Windows 均可使用 [npm 包](https://www.npmjs.com/package/@miaomeng1/dsh-sticky-notes)。lab.5 的启动器无需 Bash。macOS 已通过真实 DSH 测试，Windows 已通过模拟启动器测试，仍待真实 DSH 验证。
 
 ```sh
-npx @miaomeng1/dsh-sticky-notes@0.4.0-lab.4
+npx @miaomeng1/dsh-sticky-notes@0.4.0-lab.5
 ```
 
-**Windows** 的 npm 版 lab.4 依赖 Bash。要试用本分支的 lab.5，请下载本分支源码并解压，在有 `package.json` 的目录打开 PowerShell 执行以下命令。macOS 源码也可以用同一命令。
-
-```sh
-node cli.js
-```
-
-lab.5 还未发布到 npm。发布后两端可用 `npx @miaomeng1/dsh-sticky-notes@0.4.0-lab.5`。Windows 批处理入口尚未用真实 DSH 验证。
+从源码启动时，在包含 `package.json` 的插件目录中运行 `node cli.js`。
 
 首次使用 npx 时核对包名并输入 `y`。若浏览器未自动打开，请访问终端显示的本机地址。保持终端运行，按 Ctrl+C 停止。Web 启动只对本次进程加载插件，默认数据目录为 `~/.dsh/lab-sticky-notes`。
 
