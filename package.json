@@ -1,6 +1,6 @@
 {
   "name": "@miaomeng1/dsh-sticky-notes",
-  "version": "0.4.0-lab.4",
+  "version": "0.4.0-lab.5",
   "type": "module",
   "description": "Lab2 课程二次开发版 · 项目便签与待办管理",
   "keywords": [
@@ -50,7 +50,7 @@
     "cli.js"
   ],
   "scripts": {
-    "start": "bash start.sh",
+    "start": "node cli.js",
     "test": "node --test test/*.test.mjs",
     "test:demo": "bash test/demo.sh"
   },
