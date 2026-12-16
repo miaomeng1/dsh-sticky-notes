@@ -1,0 +1,13 @@
+name: Launcher
+on: [pull_request]
+permissions:
+  contents: read
+jobs:
+  launcher:
+    strategy:
+      matrix:
+        os: [windows-latest, macos-latest]
+    runs-on: ${{ matrix.os }}
+    steps:
+      - uses: actions/checkout@v4
+      - run: node --test test/cli.test.mjs
