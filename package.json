@@ -1,0 +1,87 @@
+{
+  "name": "@miaomeng1/dsh-sticky-notes",
+  "version": "0.4.0-lab.4",
+  "type": "module",
+  "description": "Lab2 课程二次开发版 · 项目便签与待办管理",
+  "keywords": [
+    "deepseek-harness",
+    "dsh",
+    "dsh-plugin",
+    "deepseek",
+    "sticky-notes",
+    "markdown-notes",
+    "notes",
+    "tasks",
+    "todo",
+    "task-manager",
+    "ai-agents",
+    "local-first",
+    "csv",
+    "plugin"
+  ],
+  "author": {
+    "name": "Saiful Pantho",
+    "url": "https://github.com/Saifulpantho"
+  },
+  "license": "GPL-2.0-only",
+  "engines": {
+    "dsh": ">=0.2.2-rc.5 <0.3.0 || 0.3.0-rc.2"
+  },
+  "exports": {
+    ".": "./index.js",
+    "./client": "./client.js",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg"
+  },
+  "files": [
+    "index.js",
+    "client.js",
+    "cordis.patch.yml",
+    "locale/*.json",
+    "icon.svg",
+    "README.md",
+    "start.sh",
+    "启动演示.command",
+    "UPSTREAM.md",
+    "test",
+    "demo",
+    "LICENSE",
+    "assets",
+    "cli.js"
+  ],
+  "scripts": {
+    "start": "bash start.sh",
+    "test": "node --test test/*.test.mjs",
+    "test:demo": "bash test/demo.sh"
+  },
+  "peerDependencies": {
+    "@deepseek-ai/schemastery": ">=3.18.0 <4.0.0"
+  },
+  "peerDependenciesMeta": {
+    "@deepseek-ai/schemastery": {
+      "optional": true
+    }
+  },
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    },
+    "client": {
+      "platform": "web",
+      "immediately": true,
+      "inject": []
+    }
+  },
+  "devDependencies": {
+    "playwright": "^1.66.0"
+  },
+  "bin": {
+    "dsh-sticky-notes": "cli.js"
+  },
+  "publishConfig": {
+    "access": "public"
+  },
+  "contributors": [
+    "miaomeng1"
+  ]
+}
